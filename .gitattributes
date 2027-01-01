@@ -1,0 +1,28 @@
+# -----------------------------------------------------------------------------
+# amr-video-player (.gitattributes)
+# -----------------------------------------------------------------------------
+
+# Normalize line endings on checkout / commit
+* text=auto
+
+# Binary assets (do not attempt text diff/merge)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.woff  binary
+*.woff2 binary
+*.ttf   binary
+*.eot   binary
+*.otf   binary
+*.mo    binary
+*.zip   binary
+*.pdf   binary
+*.dat   binary
+*.icc   binary
+
+# Exclude repo-meta files from GitHub "Download ZIP" / release archives
+/.gitignore    export-ignore
+/.gitattributes export-ignore

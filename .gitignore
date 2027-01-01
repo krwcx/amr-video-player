@@ -1,0 +1,44 @@
+# -----------------------------------------------------------------------------
+# amr-video-player (.gitignore)
+# -----------------------------------------------------------------------------
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Backup / temporary files
+*.bak
+*.orig
+*.rej
+*.tmp
+*.po~
+*.pot~
+
+# Local environment / secrets (root-level only)
+# NOTE: vendor .pem certificates and shipped .zip files ARE tracked.
+/.env
+/.env.*
+/*.pem
+/*.key
+/*.sql
+/*.sqlite
+/*.db
+
+# Local tooling / dependencies (guard against them)
+node_modules/
+.cache/
+.phpunit.result.cache
+
+# Editor / IDE settings
+.idea/
+.vscode/
+
+# Local backups
+/backups/
